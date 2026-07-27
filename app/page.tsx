@@ -63,7 +63,7 @@ export default function Home() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    const phoneNumber = '60104284995'; 
+    const phoneNumber = '601116407047'; 
     
     // Fully URL encoded text to prevent ampersand cutting and character encoding distortion
     const structuredMessage = 

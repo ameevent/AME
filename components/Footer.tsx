@@ -39,13 +39,13 @@ export default function Footer() {
           <ul className="space-y-1.5 mb-4 text-sm text-gray-200">
             <li>
               <a 
-                href="tel:+60123456789" 
+                href="tel:+601116407047" 
                 className="flex items-center gap-2 hover:text-[#FF9100] transition-colors w-fit"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
                   <path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.58l2.2-2.21c.28-.27.36-.66.25-1.01A11.36 11.36 0 018.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM19 12h2a9 9 0 00-9-9v2c3.87 0 7 3.13 7 7zm-4 0h2c0-2.76-2.24-5-5-5v2c1.66 0 3 1.34 3 3z" />
                 </svg>
-                +60-123456789
+                01116407047
               </a>
             </li>
             <li>
