@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "AME Events",
-  description: "Malaysia's Premier Event Production House",
+  description: "Malaysia's Premier Event Management Company",
   icons: {
     icon: "/AME-logo.png",
     shortcut: "/AME-logo.png",

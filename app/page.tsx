@@ -117,7 +117,7 @@ export default function Home() {
           <h1 className={`${bebas.className} text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white uppercase tracking-wide leading-[1.15] sm:leading-none mb-6`}>
             <span className="text-[#FF9100]">We Are</span> Malaysia's Premier{' '}
             <br className="hidden sm:block" />
-            Event Production House
+            Event Management Company
           </h1>
           
           <p className="text-gray-200 max-w-3xl text-sm sm:text-base md:text-lg leading-relaxed mb-8">
