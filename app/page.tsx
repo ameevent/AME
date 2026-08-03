@@ -148,7 +148,7 @@ export default function Home() {
               onClick={handleScrollToContact}
               className="bg-[#FF9100] text-black px-8 py-3 sm:py-4 font-bold rounded-sm hover:opacity-90 transition-opacity uppercase text-sm tracking-wider"
             >
-              Partner With Us
+              Our Client
             </button>
           </div>
 
